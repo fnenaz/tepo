@@ -90,12 +90,6 @@
     </div>
 </form>
 
-<div class="mt-6 p-4 rounded-lg bg-slate-50 border border-slate-200 text-xs text-slate-600 space-y-1">
-    <p class="font-semibold text-slate-800">Akun Pengujian Cepat (Kata Sandi: <code class="font-mono bg-slate-200 px-1 py-0.5 rounded">password123</code>)</p>
-    <p>Pasien (Data Klinis 14 Hari): <code class="font-mono text-slate-800">pasien@tepo.test</code></p>
-    <p>Mahasiswa Psikologi (Anonim): <code class="font-mono text-slate-800">konselor1@tepo.test</code></p>
-</div>
-
 <div class="mt-6 pt-5 border-t border-slate-200 text-center">
     <p class="text-sm text-slate-600">
         Belum memiliki akun?
